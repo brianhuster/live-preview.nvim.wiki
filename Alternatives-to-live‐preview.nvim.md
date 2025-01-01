@@ -28,6 +28,7 @@
 <details>
       <summary>
            <a href="https://github.com/nmassardot/nvim-preview-svg">nmassardot/nvim-preview-svg</a>
-"This plugin was created for visualizing the SVGs embedded (as HTML) in ReactJS, VueJS or, really, in any file."
       </summary>
+
+"This plugin was created for visualizing the SVGs embedded (as HTML) in ReactJS, VueJS or, really, in any file."
 </details>
