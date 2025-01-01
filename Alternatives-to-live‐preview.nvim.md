@@ -24,3 +24,9 @@
 - A Neovim plugin that supports previewing AsciiDoc files
 - Requires Nodejs, `npm`, `asciidoctor` command with the `asciidoctor-diagram` extension. 
 </details>
+
+<details>
+      <summary>
+           <a href="https://github.com/nmassardot/nvim-preview-svg">nmassardot/nvim-preview-svg</a>
+      </summary>
+</details>
